@@ -1,0 +1,8 @@
+# 官方国赛镜像：Python 3.12 / PyTorch 2.10.0 (CUDA 12.8 / cuDNN 9) / NVIDIA T4 16GB
+torch==2.10.0
+torchvision
+numpy
+pandas
+pillow
+scikit-learn
+opencv-python-headless
