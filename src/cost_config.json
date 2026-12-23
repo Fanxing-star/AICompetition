@@ -1,0 +1,8 @@
+{
+  "note": "ENS-09 最终提交所用权重与逐模型 TTA 策略（cost.py 默认读取，供官方命令 python cost.py submission.csv pictures_100 pictures_5 复现）",
+  "ckpt": [
+    "E:\\AICompetition\\runs\\EXP-09_20261101_083315\\best_auroc.pt",
+    "E:\\AICompetition\\runs\\EXP-12_20261102_144458\\best_auroc.pt"
+  ],
+  "tta": ["hv", "hflip"]
+}
